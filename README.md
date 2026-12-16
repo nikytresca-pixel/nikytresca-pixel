@@ -10,12 +10,39 @@ I'm interested in turning business and user needs into clear product requirement
 
 ## Selected projects
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| **[Emotional AI — Beyond the Interface](https://github.com/nikytresca-pixel/Emotional_AI_App_Project)** | Human–computer interaction, adaptive UX, computer vision and responsible AI. Academic team project; recovered the original four-class model, verified local inference and documented observed limitations and product requirements. | Public repository; application redevelopment planned |
-| **AuthStream — Secure and Adaptive Authentication Monitoring** | Experimental research prototype exploring anomaly detection and concept drift in authentication event streams. Combines synthetic data, chronological evaluation and machine learning baselines. | Thesis-related work in progress; source private |
-| **[MindMate — AI in Education](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM)** | Design thinking and AI-enabled education; awarded Best Design Thinking Project at the DTM workshop (2026). | Academic team project |
-| **[Shower Feedback — Applied Data Analytics in R](https://github.com/nikytresca-pixel/Shower-Feedback-R-Portfolio)** | Data preprocessing, statistical hypothesis testing and sensitivity analysis in an academic exercise. | Public repository |
+### BridgeIT — AI-Supported Requirements Engineering
+
+Academic Software Engineering team project at the University of Bologna. AI-assisted requirements analysis, human-in-the-loop validation, Domain-Driven Design and Hexagonal Architecture.
+
+**Technology:** Python, FastAPI, Google Gemini, SQLite, Docker, GitHub Actions.
+
+[Source code](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Project report](https://unibo-dtm-se-2526-bridgeit.github.io/report/)
+
+### Emotional AI — Beyond the Interface
+
+Human–Computer Interaction, adaptive UX, computer vision and responsible AI. Recovery and local inference testing of the original neural network with 538,708 parameters.
+
+[Repository](https://github.com/nikytresca-pixel/Emotional_AI_App_Project) · [Product Case Study](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model Card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md)
+
+### AuthStream — Secure and Adaptive Authentication Monitoring
+
+Ongoing thesis-related research prototype exploring anomaly detection, concept drift, machine learning and authentication data streams.
+
+*Work in progress — private repository.*
+
+### MindMate — AI in Education
+
+AI product concept developed using Design Thinking and user-centred design principles.
+
+**Award: Best Design Thinking Project — University of Bologna, 2026.**
+
+[Project on LinkedIn](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM)
+
+### Shower Feedback — Applied Data Analytics in R
+
+Statistical analysis of household energy and water consumption, including data preprocessing, hypothesis testing and sensitivity analysis.
+
+[Repository and analysis](https://github.com/nikytresca-pixel/Shower-Feedback-R-Portfolio)
 
 ## Professional experience
 
