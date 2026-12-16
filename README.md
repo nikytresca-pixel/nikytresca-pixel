@@ -20,6 +20,12 @@ I'm interested in turning business and user needs into clear product requirement
 
 ## Professional experience
 
+### Study Coach Coordinator | A.S.D. Torresavio
+*2025–2026 · Education & Team Coordination*
+
+- Coordinated study support and mentored student-athletes.
+- Organised educational activities and adapted support to individual learning needs.
+
 ### IT Project Management Consultant | HSPI — Unipol
 *2025 · IT Consulting & Digital Transformation*
 
@@ -37,11 +43,6 @@ I'm interested in turning business and user needs into clear product requirement
 
 - Coordinated international projects from order intake to delivery.
 - Monitored contractual deadlines, documentation and operational activities.
-
-### Study Coach Coordinator | A.S.D. Torresavio
-*2025–2026 · Education & Team Coordination*
-
-- Coordinated study support and mentored student-athletes.
 
 ## Education
 
