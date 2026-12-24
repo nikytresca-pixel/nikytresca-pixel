@@ -1,14 +1,14 @@
-# Ciao 👋
+# Nicole Tresca
 
 [🇬🇧 English](README.md) · **🇮🇹 Italiano** · [🇩🇪 Deutsch](README.de.md)
 
 **Trasformazione digitale · Product Ownership · Project management IT**
 
-Sono una studentessa magistrale in **Digital Transformation Management** all'Università di Bologna, con una laurea in Ingegneria Gestionale ed esperienze nella consulenza IT, nella logistica automotive e nel coordinamento di progetti internazionali. Attualmente studio all'Università di Bamberg, in Germania, nell'ambito del programma Erasmus+.
+Dalle esigenze di business a requisiti chiari e progetti coordinati.
 
-Tra esperienze lavorative e progetti universitari, mi sono occupata di requisiti, coordinamento degli stakeholder e verifica delle soluzioni. Mi interessano le decisioni di prodotto basate sui dati, l'intelligenza artificiale responsabile e la collaborazione tra funzioni aziendali e team tecnici.
+Sono laureata in Ingegneria Gestionale e studentessa magistrale in **Digital Transformation Management** all’Università di Bologna, attualmente in Erasmus a Bamberg. Le mie esperienze comprendono consulenza IT, logistica automotive e coordinamento di progetti internazionali.
 
-[LinkedIn](https://www.linkedin.com/in/nicole-tresca-7a22b329a) · [Repository GitHub](https://github.com/nikytresca-pixel?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/nicole-tresca-7a22b329a) · [Repository GitHub](https://github.com/nikytresca-pixel?tab=repositories) · [📄 CV in inglese (PDF)](assets/Nicole_Tresca_CV.pdf)
 
 ---
 
@@ -16,11 +16,11 @@ Tra esperienze lavorative e progetti universitari, mi sono occupata di requisiti
 
 | Progetto | Ambito e contributo | Link |
 | --- | --- | --- |
-| **BridgeIT — AI-Supported Requirements Engineering** | Progetto universitario di gruppo sull'analisi dei requisiti assistita dall'IA. Ho contribuito alle regole di dominio, ai flussi di validazione umana, ai test di accettazione e alla documentazione. Tra le tecnologie utilizzate: Python, FastAPI, Gemini, SQLite, Docker e GitHub Actions. | [Codice sorgente](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Report](https://unibo-dtm-se-2526-bridgeit.github.io/report/) · [Il mio contributo](https://github.com/unibo-dtm-se-2526-bridgeit/report/blob/main/sections/11-selfevaluation/index.md#nicole-tresca) |
-| **Emotional AI — Beyond the Interface** | Progetto universitario di gruppo sull'interazione uomo-computer e le interfacce adattive. Caso di studio retrospettivo sui limiti del modello, sull'IA responsabile e su una proposta di backlog, supportato dal recupero del modello e da test di inferenza. | [Repository](https://github.com/nikytresca-pixel/Emotional_AI_App_Project) · [Caso di studio](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md) |
-| **AuthStream — Secure and Adaptive Authentication Monitoring** | Prototipo di ricerca legato alla tesi. Cybersecurity, flussi di dati, rilevamento delle anomalie, machine learning e concept drift. | Privato · In corso |
-| **MindMate — AI in Education** | Progetto universitario di gruppo che applica il Design Thinking a un concetto di apprendimento supportato dall'IA. **Best Design Thinking Project, workshop DTM, Università di Bologna, 2026.** | [Progetto e riconoscimento](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM) |
-| **Shower Feedback — Applied Data Analytics in R** | Progetto universitario individuale in R: preparazione dei dati, test di ipotesi statistiche e analisi di sensibilità sui consumi domestici di energia e acqua durante la doccia. Metodi, risultati e limiti sono documentati nel repository. | [Codice e analisi](https://github.com/nikytresca-pixel/Shower-Feedback-R-Portfolio) |
+| **BridgeIT — AI-Supported Requirements Engineering** | Il mio lavoro nel team: regole di dominio, flussi di validazione umana, test di accettazione e documentazione. | [Codice sorgente](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Report](https://unibo-dtm-se-2526-bridgeit.github.io/report/) · [Il mio contributo](https://github.com/unibo-dtm-se-2526-bridgeit/report/blob/main/sections/11-selfevaluation/index.md#nicole-tresca) |
+| **MindMate — AI in Education** | Design Thinking applicato all’apprendimento supportato dall’IA. **Best Design Thinking Project**, workshop DTM, Università di Bologna, 2026. | [Progetto e riconoscimento](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM) |
+| **AuthStream — Secure and Adaptive Authentication Monitoring** | Ricerca di tesi sulle anomalie di autenticazione: dati sintetici di accesso ed esperimenti controllati su cambiamenti delle policy, storico comportamentale e falsi allarmi. | [Panoramica della ricerca](https://nikytresca-pixel.github.io/authstream-overview/) |
+| **Culture in Collaboration — International Management** | «Abbiamo un accordo». Ma condividiamo le stesse aspettative? Negoziazione, governance delle joint venture e lavoro interculturale nel corso Appalachian State–Bamberg. | [Pagina interattiva](https://nikytresca-pixel.github.io/culture-in-collaboration/) |
+| **Emotional AI — Beyond the Interface** | Interfacce adattive viste dal prodotto: limiti del modello, test di inferenza e una proposta di backlog per un uso più responsabile dell’IA. | [Caso di studio di prodotto](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md) |
 
 ## 💼 Esperienze professionali
 
@@ -79,8 +79,4 @@ Tra esperienze lavorative e progetti universitari, mi sono occupata di requisiti
 
 ## 🎯 Interessi professionali
 
-Mi interessano ruoli nella **Product Ownership**, soprattutto dove si incontrano requisiti aziendali, esperienza utente e realizzazione tecnica. Valuto anche opportunità nella trasformazione digitale e nel project management IT.
-
----
-
-[LinkedIn](https://www.linkedin.com/in/nicole-tresca-7a22b329a) · [Repository GitHub](https://github.com/nikytresca-pixel?tab=repositories) · [📄 CV in inglese (PDF)](assets/Nicole_Tresca_CV.pdf)
+Mi interessano ruoli di **Product Owner** e nel **project management IT** che colleghino requisiti aziendali, esperienza utente e realizzazione tecnica.
