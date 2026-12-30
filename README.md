@@ -14,13 +14,13 @@ I’m a Management Engineering graduate and MSc student in **Digital Transformat
 
 ## 🧩 Selected projects
 
-| Project | Behind the project | Links |
+| Project | Question / insight | Explore |
 | --- | --- | --- |
-| **BridgeIT — AI-Supported Requirements Engineering** | **What gets lost between a business idea and a software requirement?**<br><br>A team platform combining AI-assisted analysis with human validation. | [Source code](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Report](https://unibo-dtm-se-2526-bridgeit.github.io/report/) · [My contribution](https://github.com/unibo-dtm-se-2526-bridgeit/report/blob/main/sections/11-selfevaluation/index.md#nicole-tresca) |
-| **MindMate — AI in Education** | **Does getting an answer mean learning?**<br><br>A Design Thinking concept for AI-supported education. Best Design Thinking Project, UniBo DTM workshop, 2026. | [Project and recognition](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM) |
-| **AuthStream — Secure and Adaptive Authentication Monitoring** | **Can a legitimate login start looking suspicious?**<br><br>Thesis research on how authentication changes and user history affect false alarms and anomaly detection. | [Research overview](https://nikytresca-pixel.github.io/authstream-overview/) |
-| **Culture in Collaboration — International Management** | **“We have a deal.” But do we share the same expectations?**<br><br>Course insights on negotiation, joint venture governance and Appalachian State–Bamberg teamwork. | [Interactive reflection](https://nikytresca-pixel.github.io/culture-in-collaboration/) |
-| **Emotional AI — Beyond the Interface** | **The model labelled a plain white image “Sad”.**<br><br>An academic HCI project revisited to examine model limitations, user control and responsible AI design. | [Product case study](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md) |
+| **BridgeIT** | **What gets lost between a business idea and a software requirement?** | [Code](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Report](https://unibo-dtm-se-2526-bridgeit.github.io/report/) · [My role](https://github.com/unibo-dtm-se-2526-bridgeit/report/blob/main/sections/11-selfevaluation/index.md#nicole-tresca) |
+| **MindMate** | **Does getting an answer mean learning?** | [Project / award](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM) |
+| **AuthStream** | **Can a legitimate login start looking suspicious?** | [Research](https://nikytresca-pixel.github.io/authstream-overview/) |
+| **Culture in Collaboration** | **“We have a deal.” But do we share the same expectations?** | [Explore](https://nikytresca-pixel.github.io/culture-in-collaboration/) |
+| **Emotional AI** | **The model labelled a plain white image “Sad”.** | [Case study](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md) |
 
 ## 💼 Professional experience
 
