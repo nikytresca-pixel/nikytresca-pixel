@@ -16,11 +16,11 @@ I’m a Management Engineering graduate and MSc student in **Digital Transformat
 
 | Project | Question / insight | Explore |
 | --- | --- | --- |
-| **BridgeIT** | **What gets lost between a business idea and a software requirement?** | [Code](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Report](https://unibo-dtm-se-2526-bridgeit.github.io/report/) · [My role](https://github.com/unibo-dtm-se-2526-bridgeit/report/blob/main/sections/11-selfevaluation/index.md#nicole-tresca) |
-| **MindMate** | **Does getting an answer mean learning?** | [Project / award](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM) |
-| **AuthStream** | **Can a legitimate login start looking suspicious?** | [Research](https://nikytresca-pixel.github.io/authstream-overview/) |
-| **Culture in Collaboration** | **“We have a deal.” But do we share the same expectations?** | [Explore](https://nikytresca-pixel.github.io/culture-in-collaboration/) |
-| **Emotional AI** | **The model labelled a plain white image “Sad”.** | [Case study](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md) |
+| **BridgeIT** | What gets lost between a business idea and a software requirement? | [Code](https://github.com/unibo-dtm-se-2526-bridgeit/BridgeIT-artifact) · [Report](https://unibo-dtm-se-2526-bridgeit.github.io/report/) · [My role](https://github.com/unibo-dtm-se-2526-bridgeit/report/blob/main/sections/11-selfevaluation/index.md#nicole-tresca) |
+| **MindMate** | Does getting an answer mean learning? | [Project / award](https://www.linkedin.com/posts/nicole-tresca-7a22b329a_mindmate-ai-project-activity-7458061031383244801-m6hM) |
+| **AuthStream** | Can a legitimate login start looking suspicious? | [Research](https://nikytresca-pixel.github.io/authstream-overview/) |
+| **Culture in Collaboration** | “We have a deal.” But do we share the same expectations? | [Explore](https://nikytresca-pixel.github.io/culture-in-collaboration/) |
+| **Emotional AI** | The model labelled a plain white image “Sad” | [Case study](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/product-case-study.md) · [Model card](https://github.com/nikytresca-pixel/Emotional_AI_App_Project/blob/main/docs/model-card.md) |
 
 ## 💼 Professional experience
 
